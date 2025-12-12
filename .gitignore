@@ -1,0 +1,9 @@
+models/
+src/__pycache__
+inputs/
+outputs/
+results/
+data/
+submission*
+catboost_info/
+notebooks/__pycache__
